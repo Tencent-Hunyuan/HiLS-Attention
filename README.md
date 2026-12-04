@@ -10,7 +10,9 @@ Official code for the paper [Hierarchical Sparse Attention Done Right: Toward In
 
 HiLS-Attention is a chunk-wise sparse attention mechanism that learns chunk selection end-to-end under the language-modeling loss, enabling native sparse training for efficient long-context modeling.
 
+## Latest Update
 
+Further validation shows that chunk-wise sparse attention such as HiLS still falls slightly short of token-wise DSA on long-range capability. HiLS remains an effective approach for end-to-end training of chunk retrieval.
 
 ![HiLS-Attention Overview](./assets/hils_attn_overview.png)
 
